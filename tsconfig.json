@@ -12,11 +12,28 @@
       "./node_modules/@types"
     ],
     "paths": {
-      "@/*": ["*"],
-      "@shared/*": ["shared/*"],
-      "@modules/*": ["modules/*"],
-      "@infra/*": ["shared/infra/*"],
-      "@users/*": ["modules/users/*"]
+      "@/*": [
+        "*"
+      ],
+      "@shared/*": [
+        "shared/*"
+      ],
+      "@modules/*": [
+        "modules/*"
+      ],
+      "@infra/*": [
+        "shared/infra/*"
+      ],
+      "@users/*": [
+        "modules/users/*"
+      ]
     }
-  }
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "node.modules",
+    "prisma.config"
+  ]
 }
